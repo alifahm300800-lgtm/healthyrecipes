@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Healthy Food Recipes - Recipes</title>
+
+  <style>
+    /* General page styling */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #e8f8f5;
+      text-align: center;
+    }
+
+    /* Header bar styling */
+    header {
+      background-color: #88d8c0;
+      padding: 20px;
+      color: white;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    /* Navigation bar */
+    nav {
+      background-color: #6cc7aa;
+      padding: 12px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #003d33;
+    }
+
+    /* Section title */
+    h2 {
+      color: #00695c;
+      margin-top: 25px;
+    }
+
+    /* Each recipe box */
+    .recipe-box {
+      width: 70%;
+      background: white;
+      margin: 25px auto;
+      padding: 20px;
+      border-radius: 12px;
+      display: flex;               /* Put image beside text */
+      align-items: center;
+      gap: 20px;                   /* Space between image and text */
+      box-shadow: 0 0 6px rgba(0,0,0,0.15);
+      text-align: left;
+    }
+
+    /* Recipe image */
+    .recipe-box img {
+      width: 220px;
+      border-radius: 10px;
+    }
+
+    /* Recipe name */
+    .recipe-box h3 {
+      color: #00695c;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Website header -->
+  <header>Healthy Food Recipes</header>
+
+  <!-- Navigation menu -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="recipes.html">Recipes</a>
+    <a href="contact.html">Contact Us</a>
+  </nav>
+
+  <h2>Our Recipes</h2>
+
+  <!-- First Recipe -->
+  <div class="recipe-box">
+    <img src="salad.jpg" alt="Avocado Salad">
+    
+    <div>
+      <h3>Avocado Salad</h3>
+      <ul>
+        <li>Avocado</li>
+        <li>Cherry Tomatoes</li>
+        <li>Lemon Juice</li>
+        <li>Olive Oil</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Second Recipe -->
+  <div class="recipe-box">
+    <img src="pancake.jpg" alt="Healthy Pancakes">
+    
+    <div>
+      <h3>Healthy Oat Pancakes</h3>
+      <ul>
+        <li>Oats</li>
+        <li>Egg</li>
+        <li>Honey</li>
+        <li>Milk</li>
+      </ul>
+    </div>
+  </div>
+
+</body>
+</html>
